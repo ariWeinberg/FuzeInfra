@@ -1088,6 +1088,13 @@ overprovisioning:
 serviceDatabases:
   # The generic service-Postgres provisioner commits provider ciphertext and
   # this gate together; consumer identity is runtime configuration.
+  - name: fuzeagent
+    enabled: false
+    role: fuzeagent_svc
+    database: fuzeagent
+    passwordSecret:
+      name: fuzeagent-db-credentials
+      key: password
   - name: fuzex
     enabled: false
     role: fuzex_svc
