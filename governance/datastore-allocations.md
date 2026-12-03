@@ -8,6 +8,7 @@ PR (or provisioning run) that creates an allocation. See
 
 | App | Role | Database | Consumer repo | Status |
 |---|---|---|---|---|
+| fuzeagent | `fuzeagent_svc` | `fuzeagent` | FuzeOne/FuzeAgent | declared; FuzeAgent must migrate its existing `ai_context` data before cutover |
 | fuzex | `fuzex_svc` | `fuzex_design_frames` | izzywdev/FuzeX | declared; generic `provision-service-postgres.yml` seals and enables the runtime declaration atomically, then `fuzex-postgres` handoff delivers the consumer URL |
 | fuzekeys | `fuzekeys_user` | `fuzekeys` | izzywdev/FuzeKeys | active (FuzeInfra#136) |
 | fuzesales | `fuzesales_svc` | `fuzesales` | izzywdev/FuzeSales | declared (FuzeInfra#153) |

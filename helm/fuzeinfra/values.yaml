@@ -142,6 +142,13 @@ serviceDbProvisioning:
 serviceDatabases:
   # Enabled by the generic service-Postgres provisioner only alongside its
   # provider SealedSecret. Consumer identity is runtime configuration, not code.
+  - name: fuzeagent
+    enabled: false
+    role: fuzeagent_svc
+    database: fuzeagent
+    passwordSecret:
+      name: fuzeagent-db-credentials
+      key: password
   - name: fuzex
     enabled: false
     role: fuzex_svc
